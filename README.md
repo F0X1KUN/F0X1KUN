@@ -1,52 +1,37 @@
-<h1> Hey <img src="https://emojis.slackmojis.com/emojis/images/1577305505/7373/hand_wave.gif?1577305505" width="50" /> What's up?</h1>
+<h1> Hey <img src="https://emojis.slackmojis.com/emojis/images/1577305505/7373/hand_wave.gif?1577305505" width="50" /> ¡Hola, soy Eduard!</h1>
 
-<p> My name is Mauro and I'm a software developer, from <img src="https://cdn-icons-png.flaticon.com/128/197/197386.png" width="17" /> <b>Brasil</b>.</p>
+<p> Mi nombre es <b>Eduard Gabriel Udrea</b> y soy estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM), desde <img src="https://cdn-icons-png.flaticon.com/128/197/197593.png" width="17" /> <b>Sevilla, España</b>.</p>
 
-## About me
+## Sobre mí
 
-- ✨ Creating bugs since 2019
-- 📚 I'm currently learning english <img src="https://cdn-icons-png.flaticon.com/128/197/197484.png" width="17" />  and docker 🐳
-- 🎯 Goals: live in a cold place ❄ and speak english 🚀
-- 🎲 And ... I play 🎸 guitar and ♟ chess online
+- 🎓 Estudiando actualmente **1º de Grado Superior DAM**.
+- 📚 Mejorando mis habilidades en lógica con **C** y gestión de datos con **SQL**.
+- 🎯 Metas: Convertirme en un desarrollador sólido y dominar el desarrollo de software.
+- 🎲 En mi tiempo libre me encontrarás en el 🏋️‍♂️ **gimnasio** o dándole a los 🎮 **videojuegos**.
 
 ## I code with
 
-<a href="https://www.typescriptlang.org" target="_blank">
-  <img align="left" title="Typescript" alt="Typescript" width="40px" src="./assets/typescript-logo.svg" />
+<a href="https://developer.mozilla.org/es/docs/Web/HTML" target="_blank">
+  <img align="left" title="HTML5" alt="HTML5" width="40px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" />
 </a>
 
-<a href="https://pt-br.reactjs.org" target="_blank">
- <img align="left" title="React and React Native" alt="React and React Native" width="40px" src="./assets/react-logo.svg" />
+<a href="https://developer.mozilla.org/es/docs/Web/CSS" target="_blank">
+ <img align="left" title="CSS3" alt="CSS3" width="40px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" />
 </a>
 
-<a href="https://tailwindcss.com" target="_blank">
- <img align="left" title="Tailwind Css" alt="Tailwind Css" width="40px" src="./assets/tailwind-logo.svg" />
+<a href="https://learn.microsoft.com/en-us/cpp/c-language/" target="_blank">
+ <img align="left" title="C" alt="C" width="40px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" />
 </a>
 
-<a href="https://nextjs.org" target="_blank">
-  <img align="left" title="Next Js" alt="Next Js" width="40px" src="./assets/next-logo.svg" />
+<a href="https://www.mysql.com/" target="_blank">
+ <img align="left" title="SQL" alt="SQL" width="40px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" />
 </a>
 
-<a href="https://nestjs.com" target="_blank">
-  <img align="left" title="Nest Js" alt="Nest Js" width="40px" src="./assets/nest-logo.svg" />
-</a>
+<br><br>
 
-<a href="https://go.dev" target="_blank">
-  <img align="left" title="Go Lang" alt="Go Lang" width="40px" src="./assets/golang-logo.svg" />
-</a>
+## Mis estadísticas de GitHub
 
-<a href="https://graphql.org" target="_blank">
-  <img align="left" title="GraphQL" alt="GraphQL" width="40px" src="./assets/graphql-logo.svg" />
-</a>
-
-<a href="https://jestjs.io/pt-BR/" target="_blank">
-  <img align="left" title="Jest" alt="Jest" width="40px" src="./assets/jest-logo.svg" />
-</a>
-
-<a href="https://www.cypress.io" target="_blank">
-  <img align="left" title="Cypress" alt="Jest" width="40px" src="./assets/cypress-logo.svg" />
-</a>
-
-<a href="https://storybook.js.org" target="_blank">
-  <img align="left" title="Storybook" alt="Storybook" width="40px" src="./assets/storybook-logo.svg" />
-</a>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=F0x1kun&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=F0x1kun&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
